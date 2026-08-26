@@ -9,6 +9,9 @@ Backend Developer from Korea
 ### [My Blog](https://seanlee0923.github.io)
 
 ✨ Thanks for visiting my profile! ✨
+
+<img width="360" height="263" alt="gif" src="https://github.com/user-attachments/assets/695f2c63-8c10-4a29-a9ce-b809518730ad" />
+
 <!---
 seanlee0923/seanlee0923 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
