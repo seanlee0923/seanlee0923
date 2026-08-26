@@ -1,9 +1,14 @@
-- 👋 Hi, I’m @seanlee0923
-- 👀 I’m interested in golang msa, docker, kubernetes
-- 🌱 I’m currently learning ... golang, kubernetes, gRPC
-- 💞️ I’m looking to collaborate on ... 
-- 📫 How to reach me ...
+# seanlee0923 (이신의)
+Backend Developer from Korea
 
+## About Me
+- 👀 I’m interested in Golang, Linux and DevOps
+- 🌱 I’m currently learning Network Programming, Linear Algebra, and Cloud Infrastructure
+- 🐢 Slowly but surely, making progress every day.
+
+### [My Blog](https://seanlee0923.github.io)
+
+✨ Thanks for visiting my profile! ✨
 <!---
 seanlee0923/seanlee0923 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
